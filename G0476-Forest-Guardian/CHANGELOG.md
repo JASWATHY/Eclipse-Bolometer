@@ -7,3 +7,4 @@
 - Step 5: verified Forest Guardian mechanics, HUD, and level balance
 - Step 6: verified Forest Guardian mechanics, HUD, and level balance
 - Step 7: verified Forest Guardian mechanics, HUD, and level balance
+- Step 8: verified Forest Guardian mechanics, HUD, and level balance
