@@ -13,3 +13,4 @@
 - docs: add scoring system details
 - docs: add win and lose conditions
 - docs: add restart and level select guide
+- docs: add browser compatibility notes
