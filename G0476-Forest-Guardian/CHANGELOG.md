@@ -30,3 +30,4 @@
 - Step 28: verified Forest Guardian mechanics, HUD, and level balance
 - Step 29: verified Forest Guardian mechanics, HUD, and level balance
 - Step 30: verified Forest Guardian mechanics, HUD, and level balance
+- Step 31: verified Forest Guardian mechanics, HUD, and level balance
