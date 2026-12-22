@@ -15,3 +15,4 @@
 - docs: add restart and level select guide
 - docs: add browser compatibility notes
 - docs: add folder structure convention for future games
+- chore: finalize G0229 Shadow House v1.0 documentation
