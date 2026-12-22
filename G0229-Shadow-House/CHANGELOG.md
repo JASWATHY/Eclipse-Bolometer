@@ -12,3 +12,4 @@
 - docs: add room light meter explanation
 - docs: add scoring system details
 - docs: add win and lose conditions
+- docs: add restart and level select guide
