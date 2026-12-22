@@ -7,3 +7,4 @@
 - docs: document Level 5 Attic Maze mechanics
 - docs: document Level 6 Master's Room mechanics
 - docs: add player movement controls guide
+- docs: add lamp interaction tips
