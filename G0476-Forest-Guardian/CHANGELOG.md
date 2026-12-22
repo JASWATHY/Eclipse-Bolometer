@@ -15,3 +15,4 @@
 - Step 13: verified Forest Guardian mechanics, HUD, and level balance
 - Step 14: verified Forest Guardian mechanics, HUD, and level balance
 - Step 15: verified Forest Guardian mechanics, HUD, and level balance
+- Step 16: verified Forest Guardian mechanics, HUD, and level balance
