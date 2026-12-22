@@ -9,3 +9,4 @@
 - docs: add player movement controls guide
 - docs: add lamp interaction tips
 - docs: add shadow ghost behavior notes
+- docs: add room light meter explanation
