@@ -5,3 +5,4 @@
 - docs: document Level 3 Cold Kitchen mechanics
 - docs: document Level 4 Dark Library mechanics
 - docs: document Level 5 Attic Maze mechanics
+- docs: document Level 6 Master's Room mechanics
