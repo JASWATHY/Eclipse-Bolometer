@@ -1,0 +1,277 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(circle at top, #132a1c 0%, #07120c 100%);
+  color: #ecfdf5;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.game-wrapper {
+  width: 100%;
+  max-width: 820px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #102418;
+  border: 1px solid #1f4730;
+  border-radius: 10px;
+  padding: 10px 16px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hud-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge {
+  background: #22c55e;
+  color: #052e16;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.hud-title h1 {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.hud-stats {
+  display: flex;
+  gap: 16px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat .label {
+  font-size: 11px;
+  color: #86efac;
+  text-transform: uppercase;
+}
+
+.stat .value {
+  font-size: 16px;
+  font-weight: 700;
+  color: #bbf7d0;
+}
+
+.health-bar-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #102418;
+  border: 1px solid #1f4730;
+  border-radius: 8px;
+  padding: 6px 14px;
+}
+
+.health-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #a7f3d0;
+  min-width: 90px;
+}
+
+.health-bar-bg {
+  flex: 1;
+  height: 12px;
+  background: #07120c;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #1f4730;
+}
+
+.health-bar-fill {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #16a34a, #4ade80);
+  transition: width 0.15s linear;
+}
+
+.health-percent {
+  font-size: 12px;
+  font-weight: 700;
+  min-width: 38px;
+  text-align: right;
+  color: #4ade80;
+}
+
+.canvas-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 800 / 520;
+  background: #08150d;
+  border: 2px solid #1f4730;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+}
+
+canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(7, 18, 12, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  backdrop-filter: blur(3px);
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay-card {
+  background: #102418;
+  border: 1px solid #285e3f;
+  border-radius: 14px;
+  padding: 26px 28px;
+  max-width: 440px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+}
+
+.overlay-card h2 {
+  font-size: 26px;
+  color: #4ade80;
+  margin-bottom: 8px;
+}
+
+.overlay-subtitle {
+  font-size: 15px;
+  color: #d1fae5;
+  margin-bottom: 12px;
+}
+
+.overlay-desc {
+  font-size: 13px;
+  color: #86efac;
+  line-height: 1.55;
+  margin-bottom: 18px;
+}
+
+.level-select {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.level-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid #285e3f;
+  background: #0a1910;
+  color: #bbf7d0;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.level-btn:hover {
+  border-color: #22c55e;
+  color: #ffffff;
+}
+
+.level-btn.active {
+  background: #22c55e;
+  color: #052e16;
+  border-color: #22c55e;
+}
+
+.overlay-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: #22c55e;
+  color: #052e16;
+  padding: 11px 22px;
+  font-size: 15px;
+}
+
+.btn-primary:hover {
+  background: #4ade80;
+}
+
+.btn-secondary {
+  background: #1f4730;
+  color: #ecfdf5;
+  padding: 11px 18px;
+  font-size: 14px;
+}
+
+.btn-secondary:hover {
+  background: #285e3f;
+}
+
+.btn-small {
+  background: #1f4730;
+  color: #ecfdf5;
+  padding: 7px 14px;
+  font-size: 13px;
+}
+
+.btn-small:hover {
+  background: #285e3f;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.footer-hint {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 12px;
+  color: #6ee7b7;
+}
