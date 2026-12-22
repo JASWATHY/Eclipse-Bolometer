@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G0229: Shadow House</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="hud">
+      <div class="hud-title">
+        <span class="badge">G0229</span>
+        <h1>Shadow House</h1>
+      </div>
+      <div class="hud-stats">
+        <div class="stat">
+          <span class="label">Level</span>
+          <span id="hud-level" class="value">1 / 6</span>
+        </div>
+        <div class="stat">
+          <span class="label">Lights</span>
+          <span id="hud-lights" class="value">0 / 3</span>
+        </div>
+        <div class="stat">
+          <span class="label">Time</span>
+          <span id="hud-time" class="value">45s</span>
+        </div>
+        <div class="stat">
+          <span class="label">Score</span>
+          <span id="hud-score" class="value">0</span>
+        </div>
+      </div>
+      <button id="btn-restart" class="btn btn-small" title="Restart Level">Restart</button>
+    </header>
+
+    <div class="power-bar-container">
+      <span class="power-label">Room Light</span>
+      <div class="power-bar-bg">
+        <div id="power-bar-fill" class="power-bar-fill"></div>
+      </div>
+      <span id="power-percent" class="power-percent">100%</span>
+    </div>
+
+    <div class="canvas-container">
+      <canvas id="gameCanvas" width="800" height="520"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <h2 id="overlay-title">Shadow House</h2>
+          <p id="overlay-subtitle" class="overlay-subtitle">Keep the lights active while exploring a haunted house.</p>
+          <p id="overlay-desc" class="overlay-desc">
+            Use <strong>Arrow Keys</strong> or <strong>WASD</strong> to move.<br />
+            Walk near unlit lamps to turn them ON.<br />
+            Do not let the room go completely dark!
+          </p>
+          <div id="level-select" class="level-select"></div>
+          <div class="overlay-actions">
+            <button id="btn-primary" class="btn btn-primary">Start Game</button>
+            <button id="btn-secondary" class="btn btn-secondary hidden">Restart Level</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer-hint">
+      <span>Move: WASD / Arrows</span>
+      <span>•</span>
+      <span>Touch lamps to light them</span>
+      <span>•</span>
+      <span>Avoid shadows</span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
