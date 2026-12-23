@@ -1,3 +1,4 @@
 # Changelog - G0476: Forest Guardian (Rebuild)
 
 - Rebuild step 1: verified gameplay, HUD, and levels
+- Rebuild step 2: verified gameplay, HUD, and levels
