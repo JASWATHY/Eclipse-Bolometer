@@ -9,3 +9,4 @@
 - Rebuild step 7: verified gameplay, HUD, and levels
 - Rebuild step 8: verified gameplay, HUD, and levels
 - Rebuild step 9: verified gameplay, HUD, and levels
+- Rebuild step 10: verified gameplay, HUD, and levels
