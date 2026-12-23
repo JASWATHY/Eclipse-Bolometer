@@ -9,3 +9,4 @@
 - Step 7: verified bolometer aim, crumbling tiles, and level balance
 - Step 8: verified bolometer aim, crumbling tiles, and level balance
 - Step 9: verified bolometer aim, crumbling tiles, and level balance
+- Step 10: verified bolometer aim, crumbling tiles, and level balance
