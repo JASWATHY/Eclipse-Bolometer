@@ -31,3 +31,4 @@
 - Step 29: verified bolometer aim, crumbling tiles, and level balance
 - Step 30: verified bolometer aim, crumbling tiles, and level balance
 - Step 31: verified bolometer aim, crumbling tiles, and level balance
+- Step 32: verified bolometer aim, crumbling tiles, and level balance
