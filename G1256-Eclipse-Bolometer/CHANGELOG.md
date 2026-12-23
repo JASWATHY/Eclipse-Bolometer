@@ -5,3 +5,4 @@
 - Step 3: verified bolometer aim, crumbling tiles, and level balance
 - Step 4: verified bolometer aim, crumbling tiles, and level balance
 - Step 5: verified bolometer aim, crumbling tiles, and level balance
+- Step 6: verified bolometer aim, crumbling tiles, and level balance
