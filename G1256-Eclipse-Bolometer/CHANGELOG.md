@@ -14,3 +14,4 @@
 - Step 12: verified bolometer aim, crumbling tiles, and level balance
 - Step 13: verified bolometer aim, crumbling tiles, and level balance
 - Step 14: verified bolometer aim, crumbling tiles, and level balance
+- Step 15: verified bolometer aim, crumbling tiles, and level balance
