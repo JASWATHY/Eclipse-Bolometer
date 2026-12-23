@@ -2,3 +2,4 @@
 
 - Rebuild step 1: verified gameplay, HUD, and levels
 - Rebuild step 2: verified gameplay, HUD, and levels
+- Rebuild step 3: verified gameplay, HUD, and levels
