@@ -24,3 +24,4 @@
 - Step 22: verified bolometer aim, crumbling tiles, and level balance
 - Step 23: verified bolometer aim, crumbling tiles, and level balance
 - Step 24: verified bolometer aim, crumbling tiles, and level balance
+- Step 25: verified bolometer aim, crumbling tiles, and level balance
